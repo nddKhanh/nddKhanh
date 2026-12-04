@@ -11,11 +11,7 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="50" alt="postgresql" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="50" alt="redis" />
-  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="50" alt="docker" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="50" alt="c++" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="50" alt="python" />
 </div>
@@ -56,19 +52,18 @@ Built by team **HaUI-ImplSolution** for the Open Source Software contest of the 
   <a href="https://github.com/HIT-Product-2026/Backend">
     <img src="https://github-readme-stats.shion.dev/api/pin/?username=HIT-Product-2026&repo=Backend&theme=dracula&hide_border=true&border_radius=5" alt="Lockly backend" />
   </a>
-  <a href="https://github.com/nddKhanh/BTL_TTCSN">
-    <img src="https://github-readme-stats.shion.dev/api/pin/?username=nddKhanh&repo=BTL_TTCSN&theme=dracula&hide_border=true&border_radius=5" alt="Moc Nhien Coffee" />
-  </a>
   <a href="https://github.com/HIT-PYTHON-2026/BTL_Group_3">
     <img src="https://github-readme-stats.shion.dev/api/pin/?username=HIT-PYTHON-2026&repo=BTL_Group_3&theme=dracula&hide_border=true&border_radius=5" alt="Hand Gesture Mouse Control" />
+  </a>
+  <a href="https://github.com/AE-AI-HIT16/MeetingMindAI">
+    <img src="https://github-readme-stats.shion.dev/api/pin/?username=AE-AI-HIT16&repo=MeetingMindAI&theme=dracula&hide_border=true&border_radius=5" alt="MeetingMindAI" />
   </a>
 </div>
 
 - **Lockly (Pando)**: location-based photo social app backend.
   Spring Boot, PostgreSQL/PostGIS, Redis, RabbitMQ, MinIO, Qdrant, WebSocket, deployed on AWS EC2 with GitHub Actions.
-- **Mộc Nhiên Coffee**: coffee ordering website with menu, cart, coupons, COD orders and an admin dashboard.
 - **Hand Gesture Mouse Control**: control the mouse with hand gestures from a webcam, using MediaPipe, OpenCV and FastAPI.
-- **[MeetingMindAI](https://github.com/AE-AI-HIT16/MeetingMindAI)**: real-time meeting transcription and summarization with streaming ASR and an LLM layer.
+- **MeetingMindAI**: real-time meeting transcription and summarization with streaming ASR and an LLM layer.
 
 ## 🏆 Achievements
 
